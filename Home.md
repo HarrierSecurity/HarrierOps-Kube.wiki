@@ -1,6 +1,6 @@
-# Harrier Ops Kube Wiki
+# HarrierOps Kube Wiki
 
-Harrier Ops Kube is a Go CLI for operator-first Kubernetes recon.
+HarrierOps Kube is a Go CLI for operator-first Kubernetes recon.
 This wiki is the guide layer: quick starts, command walkthroughs, output interpretation, and
 practical triage order for people who need useful answers fast.
 
@@ -23,7 +23,7 @@ Repo docs remain the source of truth for versioned behavior and output contracts
 - Secrets: [secrets](Secrets)
 - Later depth surface: `images`
 
-If you are new to Harrier Ops Kube, start with [Getting Started](Getting-Started), then read
+If you are new to HarrierOps Kube, start with [Getting Started](Getting-Started), then read
 [whoami](Whoami), [inventory](Inventory), and the command pages that match the cluster shape you
 actually see.
 

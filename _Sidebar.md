@@ -1,4 +1,4 @@
-# Harrier Ops Kube Wiki
+# HarrierOps Kube Wiki
 
 - [Home](Home)
 - [Getting Started](Getting-Started)

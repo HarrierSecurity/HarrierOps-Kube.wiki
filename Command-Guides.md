@@ -1,6 +1,6 @@
 # Command Guides
 
-These pages turn Harrier Ops Kube command intent into operator-facing guidance.
+These pages turn HarrierOps Kube command intent into operator-facing guidance.
 
 They are written to answer four practical questions quickly:
 

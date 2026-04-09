@@ -1,6 +1,6 @@
 # `permissions`
 
-`permissions` is the current-foothold capability command in Harrier Ops Kube.
+`permissions` is the current-foothold capability command in HarrierOps Kube.
 
 Use it when the real question is not just who is bound to what, but what this session can
 realistically do next.

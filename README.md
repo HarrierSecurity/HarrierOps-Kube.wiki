@@ -1,6 +1,6 @@
 # Wiki Seed Pages
 
-This folder holds repo-tracked draft pages for the Harrier Ops Kube GitHub wiki.
+This folder holds repo-tracked draft pages for the HarrierOps Kube GitHub wiki.
 
 Use these pages as the reviewable source for:
 

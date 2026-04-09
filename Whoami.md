@@ -1,6 +1,6 @@
 # `whoami`
 
-`whoami` is the first command to run in any Harrier Ops Kube session.
+`whoami` is the first command to run in any HarrierOps Kube session.
 
 It confirms which cluster, context, namespace, identity, and foothold shape the tool is actually
 using before you trust anything else.

@@ -1,6 +1,6 @@
 # Understanding Output
 
-Harrier Ops Kube writes table, JSON, CSV, and loot artifacts from the same underlying command
+HarrierOps Kube writes table, JSON, CSV, and loot artifacts from the same underlying command
 result.
 That means the formats are different views of the same collected data, not separate collectors.
 
@@ -18,7 +18,7 @@ harrierops-kube whoami --output json --outdir ./harrierops-kube-demo
 
 ## Artifact Layout
 
-When `--outdir` is set, Harrier Ops Kube writes under `<outdir>/`:
+When `--outdir` is set, HarrierOps Kube writes under `<outdir>/`:
 
 - `loot/<command>.json`
 - `json/<command>.json`

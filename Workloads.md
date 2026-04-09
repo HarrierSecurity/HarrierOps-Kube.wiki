@@ -1,6 +1,6 @@
 # `workloads`
 
-`workloads` is the joined workload triage command in Harrier Ops Kube.
+`workloads` is the joined workload triage command in HarrierOps Kube.
 
 Use it when you want one workload-first view that pulls together exposure, identity, and risky
 execution context instead of making you join three separate command outputs in your head.

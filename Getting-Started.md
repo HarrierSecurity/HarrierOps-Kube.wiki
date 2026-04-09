@@ -1,6 +1,6 @@
 # Getting Started
 
-This page is the fastest path from install to a believable first Harrier Ops Kube run.
+This page is the fastest path from install to a believable first HarrierOps Kube run.
 
 ## 1. Get The Binary
 
@@ -14,7 +14,7 @@ harrierops-kube <command> [global options]
 
 ## 2. Know What This Build Expects
 
-Harrier Ops Kube reuses Kubernetes access you already have.
+HarrierOps Kube reuses Kubernetes access you already have.
 It is not a login manager or a separate auth flow.
 
 The intended live operator path is:
@@ -38,7 +38,7 @@ HARRIEROPS_KUBE_FIXTURE_DIR=/path/to/fixtures \
 
 ## 3. Pick An Output Directory
 
-By default, Harrier Ops Kube writes the selected output format to stdout only.
+By default, HarrierOps Kube writes the selected output format to stdout only.
 If you want saved artifacts, pass `--outdir`:
 
 ```bash
@@ -69,7 +69,7 @@ harrierops-kube service-accounts --output table --outdir ./harrierops-kube-demo
 
 ## 5. Ask For Help
 
-Harrier Ops Kube supports root and command help:
+HarrierOps Kube supports root and command help:
 
 ```bash
 harrierops-kube help

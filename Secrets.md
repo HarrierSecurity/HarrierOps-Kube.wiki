@@ -1,6 +1,6 @@
 # `secrets`
 
-`secrets` is the secret-path triage command in Harrier Ops Kube.
+`secrets` is the secret-path triage command in HarrierOps Kube.
 
 Use it when you need to know where trust material is visible, which secret stories matter first,
 and what they are likely to unlock next without dumping values.

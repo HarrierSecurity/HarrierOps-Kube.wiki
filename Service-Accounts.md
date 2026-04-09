@@ -1,6 +1,6 @@
 # `service-accounts`
 
-`service-accounts` is the workload-to-identity triage command in Harrier Ops Kube.
+`service-accounts` is the workload-to-identity triage command in HarrierOps Kube.
 
 Use it when you need to see which service-account paths matter because of the workloads attached to
 them, not just because the identities exist.

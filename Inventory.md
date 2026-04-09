@@ -1,6 +1,6 @@
 # `inventory`
 
-`inventory` is the fastest orientation command in Harrier Ops Kube.
+`inventory` is the fastest orientation command in HarrierOps Kube.
 
 Use it when you need to understand what kind of Kubernetes environment you landed in before you
 choose the next deeper command.

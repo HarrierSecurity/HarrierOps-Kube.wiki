@@ -1,6 +1,6 @@
 # `rbac`
 
-`rbac` is the grant-evidence command in Harrier Ops Kube.
+`rbac` is the grant-evidence command in HarrierOps Kube.
 
 Use it when you need to inspect who is bound to what, at what scope, and why a later capability or
 identity story might matter.

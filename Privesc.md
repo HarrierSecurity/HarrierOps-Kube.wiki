@@ -1,6 +1,6 @@
 # `privesc`
 
-`privesc` is the escalation-triage command in Harrier Ops Kube.
+`privesc` is the escalation-triage command in HarrierOps Kube.
 
 Use it when you want the shortest honest answer to which visible path could broaden the current
 foothold into more control.

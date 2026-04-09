@@ -1,6 +1,6 @@
 # Post-Exposure Kubernetes Triage
 
-Harrier Ops Kube is most useful in the part of Kubernetes response that matters right after initial
+HarrierOps Kube is most useful in the part of Kubernetes response that matters right after initial
 exposure:
 figuring out what the foothold actually is, which paths look reachable, which workloads matter, and
 how far trust could spread next.
@@ -116,14 +116,14 @@ Focus on:
 - short, credible paths that could broaden control
 - posture-only leads that are worth keeping visible without overselling them
 
-## Why Harrier Ops Kube Matters Here
+## Why HarrierOps Kube Matters Here
 
 Post-exposure Kubernetes work usually stalls in one of two places:
 
 - the operator never really confirms what foothold they are using
 - the operator sees too many objects and not enough prioritization
 
-Harrier Ops Kube is useful because it keeps the first questions practical:
+HarrierOps Kube is useful because it keeps the first questions practical:
 
 - what is this foothold
 - what looks reachable

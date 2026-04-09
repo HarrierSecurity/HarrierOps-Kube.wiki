@@ -1,6 +1,6 @@
 # `exposure`
 
-`exposure` is the outside-facing path triage command in Harrier Ops Kube.
+`exposure` is the outside-facing path triage command in HarrierOps Kube.
 
 Use it when you need to know which visible cluster edges deserve attention first and what they
 appear to belong to.
