@@ -11,6 +11,7 @@ Repo docs remain the source of truth for versioned behavior and output contracts
 - [Getting Started](Getting-Started)
 - [Understanding Output](Understanding-Output)
 - [Command Guides](Command-Guides)
+- [Chains](Chains)
 - [Post-Exposure Kubernetes Triage](Post-Exposure-Kubernetes-Triage)
 
 ## Current Command Guide Coverage
@@ -18,6 +19,7 @@ Repo docs remain the source of truth for versioned behavior and output contracts
 - Core: [inventory](Inventory)
 - Identity: [whoami](Whoami), [rbac](RBAC), [service-accounts](Service-Accounts),
   [permissions](Permissions), [privesc](Privesc)
+- Orchestration: [chains](Chains), [workload-identity-pivot](Workload-Identity-Pivot)
 - Workload: [workloads](Workloads)
 - Exposure: [exposure](Exposure)
 - Secrets: [secrets](Secrets)
@@ -70,6 +72,7 @@ harrierops-kube rbac --output table
 harrierops-kube permissions --output table
 harrierops-kube secrets --output table
 harrierops-kube privesc --output table
+harrierops-kube chains workload-identity-pivot --output table
 ```
 
 ## What Lives Where

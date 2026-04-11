@@ -24,6 +24,14 @@
 </details>
 
 <details open>
+<summary>Orchestration</summary>
+
+- [chains](Chains)
+- [workload-identity-pivot](Workload-Identity-Pivot)
+
+</details>
+
+<details open>
 <summary>Workload</summary>
 
 - [workloads](Workloads)

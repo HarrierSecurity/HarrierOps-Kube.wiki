@@ -21,6 +21,11 @@ They are written to answer four practical questions quickly:
 - [permissions](Permissions)
 - [privesc](Privesc)
 
+## Orchestration Command Guides
+
+- [chains](Chains)
+- [workload-identity-pivot](Workload-Identity-Pivot)
+
 ## Workload Command Guides
 
 - [workloads](Workloads)
@@ -50,6 +55,8 @@ Start with:
 
 Then pivot based on what you learn:
 
+- use [chains](Chains) when the next useful answer depends on a bounded joined path instead of one
+  command at a time
 - use [exposure](Exposure) when outside-facing paths are already visible
 - use [workloads](Workloads) when the important question is which running thing changes the story
   first
@@ -80,6 +87,7 @@ harrierops-kube service-accounts --output table
 harrierops-kube rbac --output table
 harrierops-kube permissions --output table
 harrierops-kube privesc --output table
+harrierops-kube chains workload-identity-pivot --output table
 ```
 
 For a secret-path follow-up:
