@@ -31,9 +31,14 @@ actually see.
 
 ## Current Runtime Note
 
-The command surface in this wiki matches the current CLI, but the build is still fixture-backed.
-If you want to reproduce the example output today from a local checkout, set
-`HARRIEROPS_KUBE_FIXTURE_DIR` to a fixture directory before you run commands.
+The command surface in this wiki matches the current CLI, and the current live path uses
+HarrierOps Kube's own Kubernetes API wrapper instead of shelling out to `kubectl`.
+It still reuses the same `kubeconfig`, context, and namespace choices you would normally use with
+`kubectl`, but collection now happens through the tool's internal live provider.
+
+If you want to reproduce the example output in this wiki exactly from a local checkout, you can
+still set `HARRIEROPS_KUBE_FIXTURE_DIR` and run against the repo fixtures instead of a live
+cluster.
 
 The operator command shape stays the same:
 

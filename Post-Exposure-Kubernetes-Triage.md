@@ -5,9 +5,9 @@ exposure:
 figuring out what the foothold actually is, which paths look reachable, which workloads matter, and
 how far trust could spread next.
 
-Use this workflow when the reader arrived worried about a compromised workstation, a stolen
-`kubeconfig`, a reused token, a suspicious pod shell, or a cluster that may already have been
-touched by someone else.
+Use this workflow when you are looking at a compromised workstation, a stolen `kubeconfig`, a
+reused token, a suspicious pod shell, or a cluster that may already have been touched by someone
+else.
 
 The goal is not to run every command at random.
 The goal is to confirm the foothold, identify exposed or high-consequence workloads, and then move
@@ -120,8 +120,8 @@ Focus on:
 
 Post-exposure Kubernetes work usually stalls in one of two places:
 
-- the operator never really confirms what foothold they are using
-- the operator sees too many objects and not enough prioritization
+- you never really confirm what foothold you are using
+- you see too many objects and not enough prioritization
 
 HarrierOps Kube is useful because it keeps the first questions practical:
 

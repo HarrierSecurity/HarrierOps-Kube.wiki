@@ -16,24 +16,40 @@ harrierops-kube <command> [global options]
 
 HarrierOps Kube reuses Kubernetes access you already have.
 It is not a login manager or a separate auth flow.
+It now talks to the Kubernetes API through its own wrapper/provider layer instead of depending on
+`kubectl` command execution for collection.
 
 The intended live operator path is:
 
-- a working `kubectl` context
+- a working Kubernetes context
 - a readable `kubeconfig`
 - optional `--context` or `--namespace` overrides when you need them
 
+In practice, that means:
+
+- HarrierOps Kube reads the same kubeconfig and context information you already use
+- it talks to the Kubernetes API directly through its own client layer
+- `kubectl` is still a useful sanity check, but it is no longer the collection engine behind the
+  tool
+
 Current build note:
 
-- live `kubectl` collection is not wired in this build
-- example output in this wiki comes from the repo's reference fixtures
-- to reproduce it today, set `HARRIEROPS_KUBE_FIXTURE_DIR` to a fixture directory
+- the normal path is live API-backed collection from your kubeconfig and current scope
+- example output in this wiki still comes from the repo's reference fixtures for repeatability
+- if you want to reproduce those examples exactly, set `HARRIEROPS_KUBE_FIXTURE_DIR` to a fixture
+  directory
 
 Example:
 
 ```bash
 HARRIEROPS_KUBE_FIXTURE_DIR=/path/to/fixtures \
   harrierops-kube whoami --output table
+```
+
+Live example:
+
+```bash
+harrierops-kube whoami --output table
 ```
 
 ## 3. Pick An Output Directory
